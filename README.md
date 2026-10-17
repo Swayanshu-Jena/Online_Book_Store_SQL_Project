@@ -1,4 +1,4 @@
-# OXFORD Book Store Data Analysis using SQL
+# OXFORD Book Store Analysis using SQL
 
 <img width="3262" height="1160" alt="OXFORD" src="https://github.com/user-attachments/assets/54911efd-58bb-434b-a2ee-ad8de2f83668" />
 
